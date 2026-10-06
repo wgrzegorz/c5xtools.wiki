@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="600" height="236" fill="#0d0d0d"/>
+  <text x="30" y="26" fill="#e8e8e8" font-size="13" font-weight="700">Address spaces</text>
+  <text x="155" y="26" fill="#7a7a7a" font-size="11">224K words total, four individually selectable segments</text>
+  <g font-size="11" fill="#c9c9c9">
+    <text x="30" y="71">Program memory space</text>
+    <text x="30" y="111">Local data memory space</text>
+    <text x="30" y="151">Input/output ports</text>
+    <text x="30" y="191">Global data memory space</text>
+  </g>
+  <g text-anchor="middle" font-size="12" font-weight="700">
+    <rect x="200" y="54" width="370" height="28" fill="#5aa9e6" fill-opacity="0.18" stroke="#dcdcdc" stroke-width="1.3"/>
+    <text x="385" y="73" fill="#bfe0ff">64K words</text>
+    <rect x="200" y="94" width="370" height="28" fill="#b084e0" fill-opacity="0.18" stroke="#dcdcdc" stroke-width="1.3"/>
+    <text x="385" y="113" fill="#e0ccff">64K words</text>
+    <rect x="200" y="134" width="370" height="28" fill="#e0a53a" fill-opacity="0.18" stroke="#dcdcdc" stroke-width="1.3"/>
+    <text x="385" y="153" fill="#f4d79a">64K words</text>
+    <rect x="200" y="174" width="370" height="28" fill="none" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+    <rect x="200" y="174" width="185" height="28" fill="#5fd07a" fill-opacity="0.18" stroke="#dcdcdc" stroke-width="1.3"/>
+    <text x="292" y="193" fill="#c6f0d1">32K words</text>
+  </g>
+  <text x="392" y="193" fill="#7a7a7a" font-size="10">overlays local data space</text>
+  <text x="200" y="224" fill="#6f6f6f" font-size="10">Bar length is proportional to size; the dashed frame marks the 64K address reach.</text>
+</svg>

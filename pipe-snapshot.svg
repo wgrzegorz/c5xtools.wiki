@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="560" height="244" fill="#0d0d0d"/>
+  <text x="20" y="26" fill="#e8e8e8" font-size="13" font-weight="700">Pipeline, steady state</text>
+  <text x="200" y="26" fill="#7a7a7a" font-size="11">what each stage holds on four consecutive cycles</text>
+  <g fill="#9a9a9a" font-size="11" text-anchor="middle">
+    <text x="180" y="58">cycle t</text>
+    <text x="280" y="58">t+1</text>
+    <text x="380" y="58">t+2</text>
+    <text x="480" y="58">t+3</text>
+  </g>
+  <g fill="#c9c9c9" font-size="12" text-anchor="end">
+    <text x="122" y="89">Fetch (F)</text>
+    <text x="122" y="129">Decode (D)</text>
+    <text x="122" y="169">Read (R)</text>
+    <text x="122" y="209">Exec (E)</text>
+  </g>
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="130" y="64" width="100" height="40" fill="#5aa9e6" fill-opacity="0.30" stroke="#e8e8e8" stroke-width="1.6"/>
+    <text x="180" y="89" fill="#bfe0ff">N</text>
+    <rect x="230" y="64" width="100" height="40" fill="#5aa9e6" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="280" y="89" fill="#bfe0ff">N+1</text>
+    <rect x="330" y="64" width="100" height="40" fill="#5aa9e6" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="380" y="89" fill="#bfe0ff">N+2</text>
+    <rect x="430" y="64" width="100" height="40" fill="#5aa9e6" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="480" y="89" fill="#bfe0ff">N+3</text>
+
+    <rect x="130" y="104" width="100" height="40" fill="#b084e0" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="180" y="129" fill="#e0ccff">N-1</text>
+    <rect x="230" y="104" width="100" height="40" fill="#b084e0" fill-opacity="0.30" stroke="#e8e8e8" stroke-width="1.6"/>
+    <text x="280" y="129" fill="#e0ccff">N</text>
+    <rect x="330" y="104" width="100" height="40" fill="#b084e0" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="380" y="129" fill="#e0ccff">N+1</text>
+    <rect x="430" y="104" width="100" height="40" fill="#b084e0" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="480" y="129" fill="#e0ccff">N+2</text>
+
+    <rect x="130" y="144" width="100" height="40" fill="#e0a53a" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="180" y="169" fill="#f4d79a">N-2</text>
+    <rect x="230" y="144" width="100" height="40" fill="#e0a53a" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="280" y="169" fill="#f4d79a">N-1</text>
+    <rect x="330" y="144" width="100" height="40" fill="#e0a53a" fill-opacity="0.30" stroke="#e8e8e8" stroke-width="1.6"/>
+    <text x="380" y="169" fill="#f4d79a">N</text>
+    <rect x="430" y="144" width="100" height="40" fill="#e0a53a" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="480" y="169" fill="#f4d79a">N+1</text>
+
+    <rect x="130" y="184" width="100" height="40" fill="#5fd07a" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="180" y="209" fill="#c6f0d1">N-3</text>
+    <rect x="230" y="184" width="100" height="40" fill="#5fd07a" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="280" y="209" fill="#c6f0d1">N-2</text>
+    <rect x="330" y="184" width="100" height="40" fill="#5fd07a" fill-opacity="0.18" stroke="#444" stroke-width="1"/>
+    <text x="380" y="209" fill="#c6f0d1">N-1</text>
+    <rect x="430" y="184" width="100" height="40" fill="#5fd07a" fill-opacity="0.30" stroke="#e8e8e8" stroke-width="1.6"/>
+    <text x="480" y="209" fill="#c6f0d1">N</text>
+  </g>
+  <text x="130" y="238" fill="#6f6f6f" font-size="10">The highlighted diagonal is one instruction (N) moving fetch -&gt; decode -&gt; read -&gt; execute.</text>
+</svg>

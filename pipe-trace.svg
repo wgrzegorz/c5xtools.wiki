@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="620" height="420" fill="#0d0d0d"/>
+  <text x="30" y="26" fill="#e8e8e8" font-size="13" font-weight="700">Pipeline trace</text>
+  <text x="175" y="26" fill="#7a7a7a" font-size="11">a real sequence through the four stages; dummy = slot with no new work</text>
+  <g text-anchor="middle" font-size="13" font-weight="700">
+    <text x="160" y="64" fill="#bfe0ff">F</text>
+    <text x="280" y="64" fill="#e0ccff">D</text>
+    <text x="400" y="64" fill="#f4d79a">R</text>
+    <text x="520" y="64" fill="#c6f0d1">E</text>
+  </g>
+  <text x="90" y="64" fill="#9a9a9a" font-size="11" text-anchor="end">cycle</text>
+  <rect x="96" y="178" width="488" height="102" fill="#ffffff" fill-opacity="0.04" stroke="#555" stroke-dasharray="3 3"/>
+  <g fill="#9a9a9a" font-size="11" text-anchor="end">
+    <text x="90" y="100">1</text>
+    <text x="90" y="134">2</text>
+    <text x="90" y="168">3</text>
+    <text x="90" y="202">4</text>
+    <text x="90" y="236">5</text>
+    <text x="90" y="270">6</text>
+    <text x="90" y="304">7</text>
+    <text x="90" y="338">8</text>
+    <text x="90" y="372">9</text>
+  </g>
+  <g text-anchor="middle" font-size="12" font-weight="700">
+    <rect x="108" y="82" width="104" height="26" rx="3" fill="#5aa9e6" fill-opacity="0.20" stroke="#5aa9e6" stroke-width="1.3"/>
+    <text x="160" y="100" fill="#bfe0ff">ADD</text>
+    <rect x="108" y="116" width="104" height="26" rx="3" fill="#5aa9e6" fill-opacity="0.20" stroke="#5aa9e6" stroke-width="1.3"/>
+    <text x="160" y="134" fill="#bfe0ff">BCND</text>
+    <rect x="228" y="116" width="104" height="26" rx="3" fill="#b084e0" fill-opacity="0.20" stroke="#b084e0" stroke-width="1.3"/>
+    <text x="280" y="134" fill="#e0ccff">ADD</text>
+    <rect x="108" y="150" width="104" height="26" rx="3" fill="#5aa9e6" fill-opacity="0.20" stroke="#5aa9e6" stroke-width="1.3"/>
+    <text x="160" y="168" fill="#bfe0ff">LBL</text>
+    <rect x="228" y="150" width="104" height="26" rx="3" fill="#b084e0" fill-opacity="0.20" stroke="#b084e0" stroke-width="1.3"/>
+    <text x="280" y="168" fill="#e0ccff">BCND</text>
+    <rect x="348" y="150" width="104" height="26" rx="3" fill="#e0a53a" fill-opacity="0.20" stroke="#e0a53a" stroke-width="1.3"/>
+    <text x="400" y="168" fill="#f4d79a">ADD</text>
+    <rect x="108" y="184" width="104" height="26" rx="3" fill="#5aa9e6" fill-opacity="0.20" stroke="#5aa9e6" stroke-width="1.3"/>
+    <text x="160" y="202" fill="#bfe0ff">ADD</text>
+    <rect x="228" y="184" width="104" height="26" rx="3" fill="#b084e0" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="280" y="202" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="348" y="184" width="104" height="26" rx="3" fill="#e0a53a" fill-opacity="0.20" stroke="#e0a53a" stroke-width="1.3"/>
+    <text x="400" y="202" fill="#f4d79a">BCND</text>
+    <rect x="468" y="184" width="104" height="26" rx="3" fill="#5fd07a" fill-opacity="0.20" stroke="#5fd07a" stroke-width="1.3"/>
+    <text x="520" y="202" fill="#c6f0d1">ADD</text>
+    <rect x="108" y="218" width="104" height="26" rx="3" fill="#5aa9e6" fill-opacity="0.20" stroke="#5aa9e6" stroke-width="1.3"/>
+    <text x="160" y="236" fill="#bfe0ff">SUB</text>
+    <rect x="228" y="218" width="104" height="26" rx="3" fill="#b084e0" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="280" y="236" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="348" y="218" width="104" height="26" rx="3" fill="#e0a53a" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="400" y="236" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="468" y="218" width="104" height="26" rx="3" fill="#5fd07a" fill-opacity="0.20" stroke="#5fd07a" stroke-width="1.3"/>
+    <text x="520" y="236" fill="#c6f0d1">BCND</text>
+    <rect x="108" y="252" width="104" height="26" rx="3" fill="#5aa9e6" fill-opacity="0.20" stroke="#5aa9e6" stroke-width="1.3"/>
+    <text x="160" y="270" fill="#bfe0ff">SUB</text>
+    <rect x="228" y="252" width="104" height="26" rx="3" fill="#b084e0" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="280" y="270" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="348" y="252" width="104" height="26" rx="3" fill="#e0a53a" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="400" y="270" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="468" y="252" width="104" height="26" rx="3" fill="#5fd07a" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="520" y="270" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="228" y="286" width="104" height="26" rx="3" fill="#b084e0" fill-opacity="0.20" stroke="#b084e0" stroke-width="1.3"/>
+    <text x="280" y="304" fill="#e0ccff">SUB</text>
+    <rect x="348" y="286" width="104" height="26" rx="3" fill="#e0a53a" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="400" y="304" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="468" y="286" width="104" height="26" rx="3" fill="#5fd07a" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="520" y="304" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="348" y="320" width="104" height="26" rx="3" fill="#e0a53a" fill-opacity="0.20" stroke="#e0a53a" stroke-width="1.3"/>
+    <text x="400" y="338" fill="#f4d79a">SUB</text>
+    <rect x="468" y="320" width="104" height="26" rx="3" fill="#5fd07a" fill-opacity="0.07" stroke="#555" stroke-width="1"/>
+    <text x="520" y="338" fill="#8a8a8a" font-size="11" font-weight="400">dummy</text>
+    <rect x="468" y="354" width="104" height="26" rx="3" fill="#5fd07a" fill-opacity="0.20" stroke="#5fd07a" stroke-width="1.3"/>
+    <text x="520" y="372" fill="#c6f0d1">SUB</text>
+  </g>
+  <text x="96" y="404" fill="#6f6f6f" font-size="10">The dashed band (cycles 4-6) is the filled pipe: all four stages busy at once.</text>
+</svg>

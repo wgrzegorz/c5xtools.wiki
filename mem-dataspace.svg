@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 410" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="540" height="410" fill="#0d0d0d"/>
+  <text x="30" y="26" fill="#e8e8e8" font-size="13" font-weight="700">Data space</text>
+  <text x="128" y="26" fill="#7a7a7a" font-size="11">page-0 layout and beyond (not to scale)</text>
+  <g text-anchor="middle" font-size="11">
+    <rect x="120" y="56" width="400" height="36" fill="#2b2b2b"/>
+    <text x="320" y="78" fill="#9a9a9a">Reserved</text>
+    <rect x="120" y="92" width="400" height="36" fill="#5aa9e6" fill-opacity="0.18"/>
+    <text x="320" y="114" fill="#bfe0ff">CPU registers (IMR .. BMAR)</text>
+    <rect x="120" y="128" width="400" height="36" fill="#b084e0" fill-opacity="0.18"/>
+    <text x="320" y="150" fill="#e0ccff">Peripheral / serial / test regs</text>
+    <rect x="120" y="164" width="400" height="36" fill="#e0a53a" fill-opacity="0.18"/>
+    <text x="320" y="186" fill="#f4d79a">Memory-mapped I/O ports (16)</text>
+    <rect x="120" y="200" width="400" height="36" fill="#46c2a0" fill-opacity="0.18"/>
+    <text x="320" y="222" fill="#b7ecdd">Scratch-pad RAM (DARAM B2, 32 words)</text>
+    <rect x="120" y="236" width="400" height="36" fill="#2b2b2b"/>
+    <text x="320" y="258" fill="#9a9a9a">Reserved</text>
+    <rect x="120" y="272" width="400" height="36" fill="#5fd07a" fill-opacity="0.18"/>
+    <text x="320" y="294" fill="#c6f0d1">DARAM B0 (512w, CNF=0) / Reserved (CNF=1)</text>
+    <rect x="120" y="308" width="400" height="36" fill="#5fd07a" fill-opacity="0.18"/>
+    <text x="320" y="330" fill="#c6f0d1">DARAM B1 (512 words)</text>
+    <rect x="120" y="344" width="400" height="36" fill="#39424a"/>
+    <text x="320" y="366" fill="#c3cdd4">Reserved / SARAM / off-chip</text>
+  </g>
+  <g stroke="#dcdcdc" stroke-width="1.3" fill="none">
+    <rect x="120" y="56" width="400" height="324"/>
+  </g>
+  <g stroke="#dcdcdc" stroke-width="1">
+    <line x1="120" y1="92" x2="520" y2="92"/>
+    <line x1="120" y1="128" x2="520" y2="128"/>
+    <line x1="120" y1="164" x2="520" y2="164"/>
+    <line x1="120" y1="200" x2="520" y2="200"/>
+    <line x1="120" y1="236" x2="520" y2="236"/>
+    <line x1="120" y1="272" x2="520" y2="272"/>
+    <line x1="120" y1="308" x2="520" y2="308"/>
+    <line x1="120" y1="344" x2="520" y2="344"/>
+  </g>
+  <g fill="#9a9a9a" font-size="10" text-anchor="end">
+    <text x="112" y="60">0000h</text>
+    <text x="112" y="96">0004h</text>
+    <text x="112" y="132">0020h</text>
+    <text x="112" y="168">0050h</text>
+    <text x="112" y="204">0060h</text>
+    <text x="112" y="240">0080h</text>
+    <text x="112" y="276">0100h</text>
+    <text x="112" y="312">0300h</text>
+    <text x="112" y="348">0500h</text>
+    <text x="112" y="383">FFFFh</text>
+  </g>
+  <text x="120" y="400" fill="#6f6f6f" font-size="10">Source: SPRU056D. Low addresses at top; sizes not drawn to scale.</text>
+</svg>

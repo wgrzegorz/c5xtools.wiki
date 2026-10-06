@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs><marker id="ah" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#9a9a9a"/></marker></defs>
+  <rect x="0" y="0" width="1000" height="360" fill="#0d0d0d"/>
+  <text x="30" y="30" fill="#e8e8e8" font-size="13" font-weight="700">Combining input sections</text>
+  <text x="250" y="30" fill="#7a7a7a" font-size="11">default allocation merges input sections of the same name</text>
+  <g text-anchor="middle" font-size="12" font-weight="700" fill="#c9c9c9">
+    <text x="115" y="56">file1.obj</text>
+    <text x="325" y="56">file2.obj</text>
+    <text x="750" y="56">linked output</text>
+  </g>
+  <rect x="40" y="70" width="150" height="30" rx="3" fill="#5aa9e6" fill-opacity="0.18" stroke="#5aa9e6" stroke-width="1.3"/>
+  <text x="115" y="89" fill="#bfe0ff" font-size="12" font-weight="700" text-anchor="middle">.text</text>
+  <rect x="40" y="108" width="150" height="30" rx="3" fill="#b084e0" fill-opacity="0.18" stroke="#b084e0" stroke-width="1.3"/>
+  <text x="115" y="127" fill="#e0ccff" font-size="12" font-weight="700" text-anchor="middle">.data</text>
+  <rect x="40" y="146" width="150" height="30" rx="3" fill="#e0a53a" fill-opacity="0.18" stroke="#e0a53a" stroke-width="1.3"/>
+  <text x="115" y="165" fill="#f4d79a" font-size="12" font-weight="700" text-anchor="middle">.bss</text>
+  <rect x="40" y="184" width="150" height="30" rx="3" fill="#5fd07a" fill-opacity="0.18" stroke="#5fd07a" stroke-width="1.3"/>
+  <text x="115" y="203" fill="#c6f0d1" font-size="12" font-weight="700" text-anchor="middle">table_1</text>
+  <rect x="40" y="222" width="150" height="30" rx="3" fill="#46c2a0" fill-opacity="0.18" stroke="#46c2a0" stroke-width="1.3"/>
+  <text x="115" y="241" fill="#b7ecdd" font-size="12" font-weight="700" text-anchor="middle">u_vars</text>
+  <rect x="250" y="70" width="150" height="30" rx="3" fill="#5aa9e6" fill-opacity="0.18" stroke="#5aa9e6" stroke-width="1.3"/>
+  <text x="325" y="89" fill="#bfe0ff" font-size="12" font-weight="700" text-anchor="middle">.text</text>
+  <rect x="250" y="108" width="150" height="30" rx="3" fill="#b084e0" fill-opacity="0.18" stroke="#b084e0" stroke-width="1.3"/>
+  <text x="325" y="127" fill="#e0ccff" font-size="12" font-weight="700" text-anchor="middle">.data</text>
+  <rect x="250" y="146" width="150" height="30" rx="3" fill="#e0a53a" fill-opacity="0.18" stroke="#e0a53a" stroke-width="1.3"/>
+  <text x="325" y="165" fill="#f4d79a" font-size="12" font-weight="700" text-anchor="middle">.bss</text>
+  <rect x="250" y="184" width="150" height="30" rx="3" fill="#5fd07a" fill-opacity="0.18" stroke="#5fd07a" stroke-width="1.3"/>
+  <text x="325" y="203" fill="#c6f0d1" font-size="12" font-weight="700" text-anchor="middle">table_1</text>
+  <rect x="250" y="222" width="150" height="30" rx="3" fill="#46c2a0" fill-opacity="0.18" stroke="#46c2a0" stroke-width="1.3"/>
+  <text x="325" y="241" fill="#b7ecdd" font-size="12" font-weight="700" text-anchor="middle">u_vars</text>
+  <rect x="250" y="260" width="150" height="30" rx="3" fill="#ff6b6b" fill-opacity="0.18" stroke="#ff6b6b" stroke-width="1.3"/>
+  <text x="325" y="279" fill="#ffc9c9" font-size="12" font-weight="700" text-anchor="middle">fft</text>
+  <rect x="640" y="70" width="220" height="30" rx="3" fill="#5aa9e6" fill-opacity="0.18" stroke="#5aa9e6" stroke-width="1.3"/>
+  <text x="750" y="89" fill="#bfe0ff" font-size="11" font-weight="700" text-anchor="middle">.text (file1+file2)</text>
+  <rect x="640" y="108" width="220" height="30" rx="3" fill="#b084e0" fill-opacity="0.18" stroke="#b084e0" stroke-width="1.3"/>
+  <text x="750" y="127" fill="#e0ccff" font-size="11" font-weight="700" text-anchor="middle">.data (file1+file2)</text>
+  <rect x="640" y="146" width="220" height="30" rx="3" fill="#5fd07a" fill-opacity="0.18" stroke="#5fd07a" stroke-width="1.3"/>
+  <text x="750" y="165" fill="#c6f0d1" font-size="11" font-weight="700" text-anchor="middle">table_1 (file1+file2)</text>
+  <rect x="640" y="184" width="220" height="30" rx="3" fill="#ff6b6b" fill-opacity="0.18" stroke="#ff6b6b" stroke-width="1.3"/>
+  <text x="750" y="203" fill="#ffc9c9" font-size="11" font-weight="700" text-anchor="middle">fft (file2)</text>
+  <rect x="640" y="260" width="220" height="30" rx="3" fill="#e0a53a" fill-opacity="0.18" stroke="#e0a53a" stroke-width="1.3"/>
+  <text x="750" y="279" fill="#f4d79a" font-size="11" font-weight="700" text-anchor="middle">.bss (file1+file2)</text>
+  <rect x="640" y="298" width="220" height="30" rx="3" fill="#46c2a0" fill-opacity="0.18" stroke="#46c2a0" stroke-width="1.3"/>
+  <text x="750" y="317" fill="#b7ecdd" font-size="11" font-weight="700" text-anchor="middle">u_vars (file1+file2)</text>
+  <line x1="400" y1="85" x2="632" y2="85" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="400" y1="123" x2="632" y2="123" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M400,161 H470 V275 H632" stroke="#9a9a9a" stroke-width="1.6" fill="none" marker-end="url(#ah)"/>
+  <g fill="#9a9a9a" font-size="11">
+    <text x="876" y="114">program memory</text>
+    <text x="876" y="130">(PAGE 0)</text>
+    <text x="876" y="282">data memory</text>
+    <text x="876" y="304">(PAGE 1)</text>
+  </g>
+  <text x="30" y="346" fill="#6f6f6f" font-size="10">Initialized sections go to program memory; uninitialized (.bss, u_vars) go to data memory. Color identifies each section across columns.</text>
+</svg>

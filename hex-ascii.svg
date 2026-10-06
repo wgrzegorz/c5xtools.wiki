@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 906 284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="906" height="284" fill="#0d0d0d"/>
+  <text x="30" y="30" fill="#e8e8e8" font-size="13" font-weight="700">ASCII-Hex stream</text>
+  <text x="166" y="30" fill="#7a7a7a" font-size="11">file framed by STX/ETX; an address record precedes the bytes</text>
+  <g font-size="18" text-anchor="middle" font-weight="700">
+    <rect x="30" y="46" width="66" height="36" rx="3" fill="#8a8a8a" fill-opacity="0.18" stroke="#8a8a8a" stroke-width="1.2"/>
+    <text x="63" y="70" fill="#c9c9c9" font-size="16">STX</text>
+    <rect x="116" y="46" width="22" height="36" rx="3" fill="#e0a53a" fill-opacity="0.18" stroke="#e0a53a" stroke-width="1.2"/>
+    <text x="127" y="70" fill="#f4d79a" font-size="18">$</text>
+    <rect x="138" y="46" width="22" height="36" rx="3" fill="#e0a53a" fill-opacity="0.18" stroke="#e0a53a" stroke-width="1.2"/>
+    <text x="149" y="70" fill="#f4d79a" font-size="18">A</text>
+    <rect x="160" y="46" width="22" height="36" rx="3" fill="#b084e0" fill-opacity="0.18" stroke="#b084e0" stroke-width="1.2"/>
+    <text x="171" y="70" fill="#e0ccff" font-size="18">0</text>
+    <rect x="182" y="46" width="22" height="36" rx="3" fill="#b084e0" fill-opacity="0.18" stroke="#b084e0" stroke-width="1.2"/>
+    <text x="193" y="70" fill="#e0ccff" font-size="18">0</text>
+    <rect x="204" y="46" width="22" height="36" rx="3" fill="#b084e0" fill-opacity="0.18" stroke="#b084e0" stroke-width="1.2"/>
+    <text x="215" y="70" fill="#e0ccff" font-size="18">0</text>
+    <rect x="226" y="46" width="22" height="36" rx="3" fill="#b084e0" fill-opacity="0.18" stroke="#b084e0" stroke-width="1.2"/>
+    <text x="237" y="70" fill="#e0ccff" font-size="18">0</text>
+    <rect x="248" y="46" width="22" height="36" rx="3" fill="#8a8a8a" fill-opacity="0.18" stroke="#8a8a8a" stroke-width="1.2"/>
+    <text x="259" y="70" fill="#c9c9c9" font-size="18">,</text>
+    <rect x="290" y="46" width="200" height="36" rx="3" fill="#5fd07a" fill-opacity="0.18" stroke="#5fd07a" stroke-width="1.2"/>
+    <text x="390" y="70" fill="#c6f0d1" font-size="16">FF FF FF ...</text>
+    <rect x="510" y="46" width="66" height="36" rx="3" fill="#8a8a8a" fill-opacity="0.18" stroke="#8a8a8a" stroke-width="1.2"/>
+    <text x="543" y="70" fill="#c9c9c9" font-size="16">ETX</text>
+  </g>
+  <path d="M510,82 V114 H606" stroke="#8a8a8a" stroke-width="1.4" fill="none"/>
+  <circle cx="510" cy="82" r="2.4" fill="#8a8a8a"/>
+  <text x="618" y="118" fill="#c9c9c9" font-size="13" font-weight="700">end of file control (ETX, 03h)</text>
+  <path d="M290,82 V142 H606" stroke="#5fd07a" stroke-width="1.4" fill="none"/>
+  <circle cx="290" cy="82" r="2.4" fill="#5fd07a"/>
+  <text x="618" y="146" fill="#c6f0d1" font-size="13" font-weight="700">data: byte values, space-separated</text>
+  <path d="M248,82 V170 H606" stroke="#8a8a8a" stroke-width="1.4" fill="none"/>
+  <circle cx="248" cy="82" r="2.4" fill="#8a8a8a"/>
+  <text x="618" y="174" fill="#c9c9c9" font-size="13" font-weight="700">address record terminator  ,</text>
+  <path d="M160,82 V198 H606" stroke="#b084e0" stroke-width="1.4" fill="none"/>
+  <circle cx="160" cy="82" r="2.4" fill="#b084e0"/>
+  <text x="618" y="202" fill="#e0ccff" font-size="13" font-weight="700">16-bit address  0000h</text>
+  <path d="M116,82 V226 H606" stroke="#e0a53a" stroke-width="1.4" fill="none"/>
+  <circle cx="116" cy="82" r="2.4" fill="#e0a53a"/>
+  <text x="618" y="230" fill="#f4d79a" font-size="13" font-weight="700">address record tag  $A</text>
+  <path d="M30,82 V254 H606" stroke="#8a8a8a" stroke-width="1.4" fill="none"/>
+  <circle cx="30" cy="82" r="2.4" fill="#8a8a8a"/>
+  <text x="618" y="258" fill="#c9c9c9" font-size="13" font-weight="700">start of file control (STX, 02h)</text>
+</svg>
